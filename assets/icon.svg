@@ -1,9 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="last30days">
-  <rect width="512" height="512" rx="112" fill="#6F42C1"/>
-  <rect x="112" y="124" width="288" height="272" rx="40" fill="#FFFFFF"/>
-  <rect x="112" y="124" width="288" height="72" rx="40" fill="#E9DFFB"/>
-  <rect x="112" y="164" width="288" height="32" fill="#E9DFFB"/>
-  <rect x="176" y="96" width="28" height="64" rx="14" fill="#FFFFFF"/>
-  <rect x="308" y="96" width="28" height="64" rx="14" fill="#FFFFFF"/>
-  <text x="256" y="350" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="140" font-weight="700" fill="#6F42C1">30</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" aria-label="last30days" role="img" viewBox="0 0 512 512"><rect width="512" height="512" fill="#6F42C1" rx="112"/><rect width="288" height="272" x="112" y="124" fill="#FFF" rx="40"/><rect width="288" height="72" x="112" y="124" fill="#E9DFFB" rx="40"/><rect width="288" height="32" x="112" y="164" fill="#E9DFFB"/><rect width="28" height="64" x="176" y="96" fill="#FFF" rx="14"/><rect width="28" height="64" x="308" y="96" fill="#FFF" rx="14"/><text x="256" y="350" fill="#6F42C1" font-family="Helvetica, Arial, sans-serif" font-size="140" font-weight="700" text-anchor="middle">30</text></svg>
